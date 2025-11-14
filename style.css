@@ -1,0 +1,215 @@
+body{
+    height: 100vh;
+    width: 98%;
+}
+header{
+    display: flex;
+}
+header img{
+    height: 100px;
+    width: 7%;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.container{
+    background-color: rgb(97, 19, 19);
+    display: flex;
+}
+.leftcontainer{
+    width: 50%;
+}
+h1{
+    color: white;
+    font-size: 60px;
+    font-family: 'roboto', sans-serif;
+    margin-left: 100px;
+    margin-top: 220px;
+
+}
+p{
+    margin-left: 90px;
+    font-size: 20px;
+    color: black;
+    font-family: 'roboto', sans-serif;
+}
+.leftbutton{
+       height: 15px;
+    margin-left: 600px;
+    margin-top: -40px;
+    width: 10px;
+}
+h2{
+    margin-left: 85px;
+    font-size: 28px;
+    margin-top: -10px;
+    font-weight: 1000px;
+    font-family: 'roboto', sans-serif;
+}
+.leftbutton1{
+       height: 15px;
+    margin-left: 75%;
+    width: 10px;
+    margin-top: 20px;
+}
+.rightcontainer{
+ width: 50%;
+}
+.formcontainer{
+    border: 4px solid yello;
+    background-color: transparent;
+    margin-left: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 30px;
+  padding-right: 150px;
+}
+.inputs{
+    background-color: transparent;
+    border: 3px solid white;
+    padding: 10px;
+    gap: 10px;
+    padding-right: 150px;
+    font-size: 20px;
+}
+.formcontainer label{
+    margin-bottom: 5px;
+}
+.formcontainer input::placeholder{
+ color: white;
+}
+.subscript h1{
+ font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode',
+  Geneva, Verdana, sans-serif;
+  color: black;
+  font-size: 28px;
+  margin-top: -0px;
+  margin-left: -0px;
+}
+.subscript p{
+    margin-left: -0px;
+    margin-top: -23px;
+   color: white;
+   font-size: 15px;
+}
+.checkmain{
+    display: flex;
+    margin: 10px;
+    width: 100%;
+}
+.checkbox{
+   color: white;
+    width: 100%;
+    height: 30px;
+    margin-top: -10px;
+}
+.checkbox input{
+    accent-color: transparent;
+}
+ .checkbox-1 {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid black;
+  position: relative;
+}
+/* Add a visual checkmark */
+.checkbox-1::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 6px;
+  width: 5px;
+  height: 10px;
+  border-right: 3px solid rgb(255, 255, 255);
+  border-bottom: 2px solid rgb(255, 255, 255);
+  transform: rotate(45deg);
+}
+.para{
+    color: white;
+  margin-left: 30Px;
+  border: 2px sol rgb(240, 233, 233);margin-top: -25PX;
+}
+.button{
+    height: 15px;
+    margin-left: 250px;
+    width: 10px;
+margin-top: -14px;
+}
+.abc{
+    margin-top: -18px;
+    margin-left: 10px;
+}
+.firstform{
+    height: 50px;
+    padding: 2px;
+ border: 3px solid rgb(225, 216, 216);
+    margin-top: 10px;
+}
+.para1{
+    color: white;
+    padding-top: 6px;
+}
+.checkmain1{
+       display: flex;
+    margin: 10px;
+    width: 100%;
+    font-size: 17px;
+    padding-top: 15px;
+}
+.mybutton{
+    margin-left: 250px;
+    height: 15px;
+}
+.checkmain2{
+    margin: 10px;
+    display: flex;
+    width:600px ;
+}
+.checkbox{
+    padding-top: 12px;
+}
+.button1{
+     height: 15px;
+    margin-left: -340px;
+    width: 10px;
+    margin-top: 10px;
+   margin-top: 25PX;
+}
+.checkmain3{
+       display: flex;
+    margin: 10px;
+   width:600px ;
+}
+.button2{
+     height: 15px;
+    margin-left: -335px;
+    width: 10px;
+   margin-top: 25PX;
+}
+.checkmain4{
+    display: flex;
+    margin: 10px;
+    width:600px ;
+}
+.button3{
+       height: 15px;
+    margin-left: -335px;
+    width: 10px;
+   margin-top: 25PX;
+}
+ .sub{
+    height: 200px;
+    margin-top: 10px;
+    width: 55%;
+    margin-left: 100px;
+    font-family: 'roboto',sans-serif;
+ }
+ .endbutton{
+    font-size: 25px;
+  width: 100%;
+    height: 40px;
+   display: flex;
+ }
